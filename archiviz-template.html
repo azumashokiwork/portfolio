@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Works — ArchiViz Template</title>
+<meta name="robots" content="noindex">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#111315}
+a{color:#E3A857;text-decoration:none}a:hover{color:#F2C485}
+.ph{background:repeating-linear-gradient(135deg,#1C1F22 0 12px,#202326 12px 24px);border:1px dashed #4A4F55;display:flex;align-items:center;justify-content:center;color:#9AA0A6;font-size:13px;text-align:center;padding:12px;box-sizing:border-box}
+.card{background:#181B1E;border:1px solid #2A2E33;border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card h4{margin:0;font-family:'Zen Kaku Gothic New',sans-serif;font-size:18px;color:#F1EEE8}
+.card p{margin:0;font-size:14px;line-height:1.75;color:#B9BEC4}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-family:'JetBrains Mono',monospace;font-size:11px;color:#CFD3D8;background:#24282C;border-radius:4px;padding:3px 7px}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.16em;color:#E3A857;text-transform:uppercase}
+.h2{margin:0;font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:clamp(28px,3.4vw,40px);color:#F1EEE8;line-height:1.3}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;pointer-events:none}
+video{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+</style>
+
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+
+<div style="font-family:'Noto Sans JP',sans-serif;color:#D7DADF;background:#111315;min-height:100vh">
+
+<header style="border-bottom:1px solid #24282C">
+<div style="max-width:1200px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<a href="index.html" style="font-family:'Zen Kaku Gothic New',sans-serif;font-weight:900;font-size:18px;color:#F1EEE8;letter-spacing:.04em">← Shoki Azuma / Works</a>
+<nav style="display:flex;flex-wrap:wrap;gap:20px;font-size:14px">
+<a href="#concept">Concept</a><a href="#features">Features</a><a href="#rendering">Rendering</a><a href="#architecture">Architecture</a>
+</nav>
+</div>
+</header>
+
+<section style="max-width:1200px;margin:0 auto;padding:72px 24px 56px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:18px;max-width:820px">
+<div class="eyebrow">BIM × UNREAL ENGINE&nbsp; / BLUEPRINT ONLY</div>
+<h1 style="margin: 0; font-family: 'Zen Kaku Gothic New',sans-serif; font-weight: 900; font-size: clamp(34px,5.2vw,62px); line-height: 1.2; color: #F1EEE8; max-width: 1190px">設計者の「伝えたい」を、<br>歩いて体験できる空間に。</h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.9; color: #B9BEC4; max-width: 1190px">クライアントプレゼンテーション用のウォークスルーを中心に、仕上げ・間取りの切り替え、測定、断面、日照、物件情報までをひとつのメニューにまとめた建築ビジュアライゼーション用テンプレートです。Blueprint のみで構築し、案件ごとのデータを差し替えるだけで使い回せる構成を目指しました。</p>
+</div>
+<div style="position:relative"><video controlsList="nodownload noremoteplayback" disablepictureinpicture data-v="7" poster="assets/1bafb24d8e53.jpg" controls="" data-auto="" muted="" loop="" playsinline="" preload="metadata" aria-label="ArchiViz Template ダイジェスト動画" style="width:100%;aspect-ratio:16/9;border-radius:12px;display:block;background:#000"></video><button type="button" data-vzoom="7" aria-label="動画を拡大して再生" style="position:absolute;right:8px;top:8px;z-index:2;border:0;background:rgba(0,0,0,.65);color:#F1EEE8;font-size:15px;line-height:1;width:30px;height:30px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:4px;cursor:zoom-in">⤢</button></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1px;background:#2A2E33;border:1px solid #2A2E33;border-radius:10px;overflow:hidden">
+<div style="background:#15181B;padding:18px 20px"><div class="eyebrow" style="color:#9AA0A6">Engine</div><div style="font-size:20px;font-weight:700;color:#F1EEE8;margin-top:6px">Unreal Engine 5.8</div></div>
+<div style="background:#15181B;padding:18px 20px"><div class="eyebrow" style="color:#9AA0A6">Logic</div><div style="font-size:20px;font-weight:700;color:#F1EEE8;margin-top:6px">Blueprint Only</div></div>
+<div style="background:#15181B;padding:18px 20px"><div class="eyebrow" style="color:#9AA0A6">Main Use</div><div style="font-size:20px;font-weight:700;color:#F1EEE8;margin-top:6px">ウォークスルー</div></div>
+<div style="background:#15181B;padding:18px 20px"><div class="eyebrow" style="color:#9AA0A6">Menu</div><div style="font-size:20px;font-weight:700;color:#F1EEE8;margin-top:6px">7 カテゴリ</div></div>
+</div>
+</section>
+
+<section id="concept" style="background:#15181B;border-top:1px solid #24282C;border-bottom:1px solid #24282C">
+<div style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px"><div class="eyebrow">01 — Concept</div><h2 class="h2">クリエイターとテクニカルアーティスト、両方の視点で設計。</h2></div>
+<div class="grid">
+<div class="card"><div class="eyebrow">Creator</div><h4>伝わるプレゼン体験</h4><p>ゼネコン設計部でパース・アニメーション制作と BIM 推進に携わった経験から、「打合せの場で本当に使う操作」を優先。間取りを決めてから仕上げを選ぶ、という実際の打合せの流れに合わせて機能を並べています。</p></div>
+<div class="card"><div class="eyebrow">Data Driven</div><h4>案件ごとに差し替えるだけ</h4><p>仕上げ候補・間取り・物件情報・メディアなどの内容は Primary Data Asset に分離。Blueprint を触らずに、データの追加だけで次の案件へ展開できます。</p><div class="tags"><span>PrimaryDataAsset</span><span>GameplayTags</span><span>Asset Registry</span></div></div>
+<div class="card"><div class="eyebrow">Technical</div><h4>軽く、直しやすく</h4><p>ソフト参照と非同期ロードでメモリの常駐を抑え、Tick は必要な機能だけ間引いて使用。機能ごとに Manager / Component に責務を分け、追加・削除しても他に波及しない構成です。</p><div class="tags"><span>Soft Reference</span><span>Async Load</span><span>Actor Component</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="features" style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px"><div class="eyebrow">02 — Features</div><h2 class="h2">打合せで本当に使う機能を、シンプルに。</h2><p style="margin: 0; font-size: 15px; line-height: 1.8; color: #B9BEC4; max-width: 1200px">ゼネコン設計部で打合せに立ち会ってきた経験から、操作に慣れていない施主や設計者でも迷わないことを優先しました。<br>機能は画面下のメインメニューの 7 つの分類に整理し、作業パネルは常に 1 つだけ開く、シンプルな画面構成としています。</p></div>
+<button type="button" data-zoom="8" aria-label="画面下のメインメニュー を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:10px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/a59997a42e50.jpg" alt="画面下のメインメニュー" style="width:100%;aspect-ratio:1920/1039;object-fit:cover;display:block"></button>
+
+<div style="display:flex;flex-direction:column;gap:16px"><h3 style="margin:0;font-family:'Zen Kaku Gothic New',sans-serif;font-size:22px;color:#F1EEE8">Tools / Display</h3>
+<div class="grid">
+<div class="card"><div style="position:relative"><video controlsList="nodownload noremoteplayback" disablepictureinpicture data-v="0" poster="assets/adb74bca9f96.jpg" controls="" muted="" loop="" playsinline="" preload="metadata" style="width:100%;aspect-ratio:16/9;border-radius:6px;display:block;background:#000"></video><button type="button" data-vzoom="0" aria-label="動画を拡大して再生" style="position:absolute;right:8px;top:8px;z-index:2;border:0;background:rgba(0,0,0,.65);color:#F1EEE8;font-size:15px;line-height:1;width:30px;height:30px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:4px;cursor:zoom-in">⤢</button></div><h4>テレポート</h4><p>事前に登録した地点へボタン 1 つで移動。暗転を挟んで視点の飛びを感じさせません。</p></div>
+<div class="card"><button type="button" data-zoom="0" aria-label="測定ツールで家具と天井高を計測した画面 を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:6px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/5a1cc465f77e.jpg" alt="測定ツールで家具と天井高を計測した画面" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000"></button><h4>測定ツール</h4><p style="max-width: 334px">クリックで 2 点間の寸法を表示。天井高や通路幅をその場で確認できます。</p></div>
+<div class="card"><div style="position:relative"><video controlsList="nodownload noremoteplayback" disablepictureinpicture data-v="5" poster="assets/504dc4eb0a03.jpg" controls="" muted="" loop="" playsinline="" preload="metadata" style="width:100%;aspect-ratio:16/9;border-radius:6px;display:block;background:#000"></video><button type="button" data-vzoom="5" aria-label="動画を拡大して再生" style="position:absolute;right:8px;top:8px;z-index:2;border:0;background:rgba(0,0,0,.65);color:#F1EEE8;font-size:15px;line-height:1;width:30px;height:30px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:4px;cursor:zoom-in">⤢</button></div><h4>カメラパネル</h4><p>焦点距離(mm)・視点の高さ・露出やカラーグレーディング、TiltShift の ON/OFF をパネルから操作、スクリーンショットにも対応しています。</p></div>
+<div class="card"><div style="position:relative"><video controlsList="nodownload noremoteplayback" disablepictureinpicture data-v="1" poster="assets/2f81e5c7b26d.jpg" controls="" muted="" loop="" playsinline="" preload="metadata" style="width:100%;aspect-ratio:16/9;border-radius:6px;display:block;background:#000"></video><button type="button" data-vzoom="1" aria-label="動画を拡大して再生" style="position:absolute;right:8px;top:8px;z-index:2;border:0;background:rgba(0,0,0,.65);color:#F1EEE8;font-size:15px;line-height:1;width:30px;height:30px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:4px;cursor:zoom-in">⤢</button></div><h4>断面表示</h4><p>東西南北+上の 5 面で建物を切断。切断状態をプリセットとして登録し、ボタンで切り替えられます。</p><div class="tags"><span>Static Switch</span><span>Custom Trace Channel</span></div></div>
+<div class="card"><div style="position:relative"><video controlsList="nodownload noremoteplayback" disablepictureinpicture data-v="6" poster="assets/5e3b096e34fd.jpg" controls="" muted="" loop="" playsinline="" preload="metadata" style="width:100%;aspect-ratio:16/9;border-radius:6px;display:block;background:#000"></video><button type="button" data-vzoom="6" aria-label="動画を拡大して再生" style="position:absolute;right:8px;top:8px;z-index:2;border:0;background:rgba(0,0,0,.65);color:#F1EEE8;font-size:15px;line-height:1;width:30px;height:30px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:4px;cursor:zoom-in">⤢</button></div><h4>ミニマップ / コンパス</h4><p>現在地を追従するミニマップと、方位を示すコンパス。どちらも更新頻度を間引いて負荷を抑えています。</p></div>
+<div class="card"><button type="button" data-zoom="1" aria-label="Fly モードで上空から見た建物 を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:6px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/63c8f1bc0ca9.jpg" alt="Fly モードで上空から見た建物" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000"></button><h4>歩行モード(Walk / Fly)</h4><p>壁や手すりで止まる Walk と、自由に飛べる Fly を切り替え。家具の表示・非表示で空間そのものも確認できます。</p></div>
+</div></div>
+
+<div style="display:flex;flex-direction:column;gap:16px"><h3 style="margin:0;font-family:'Zen Kaku Gothic New',sans-serif;font-size:22px;color:#F1EEE8">Design / Information</h3>
+<div class="grid">
+<div class="card"><div style="position:relative"><video controlsList="nodownload noremoteplayback" disablepictureinpicture data-v="2" poster="assets/f266b7caeb92.jpg" controls="" muted="" loop="" playsinline="" preload="metadata" style="width:100%;aspect-ratio:16/9;border-radius:6px;display:block;background:#000"></video><button type="button" data-vzoom="2" aria-label="動画を拡大して再生" style="position:absolute;right:8px;top:8px;z-index:2;border:0;background:rgba(0,0,0,.65);color:#F1EEE8;font-size:15px;line-height:1;width:30px;height:30px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:4px;cursor:zoom-in">⤢</button></div><h4>デザインパネル</h4><p>クリックした部位の仕上げ候補をパレットに表示し、その場で切り替え。候補は DataAsset で追加できます。</p><div class="tags"><span>PDA_DesignVariant</span><span>GameplayTags</span><span>Data Validation</span></div></div>
+<div class="card"><div style="position:relative"><video controlsList="nodownload noremoteplayback" disablepictureinpicture data-v="3" poster="assets/ea167c62f0bd.jpg" controls="" muted="" loop="" playsinline="" preload="metadata" style="width:100%;aspect-ratio:16/9;border-radius:6px;display:block;background:#000"></video><button type="button" data-vzoom="3" aria-label="動画を拡大して再生" style="position:absolute;right:8px;top:8px;z-index:2;border:0;background:rgba(0,0,0,.65);color:#F1EEE8;font-size:15px;line-height:1;width:30px;height:30px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:4px;cursor:zoom-in">⤢</button></div><h4>レイアウトパネル</h4><p>間取り・家具配置を Level Instance で場所ごとに切り替え。先に読み込んでから解放するため、切替時のちらつきがありません。</p><div class="tags"><span>Level Instance</span><span>Dynamic Load</span></div></div>
+<div class="card"><button type="button" data-zoom="2" aria-label="InfoSystem の物件情報パネル を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:6px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/e377cb80d392.jpg" alt="InfoSystem の物件情報パネル" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000"></button><h4>情報パネル</h4><p>周辺・物件・部屋・素材の 4 つの情報モード。住戸に入ると賃料や間取りを、面をクリックするとメーカー・品番などの素材情報を表示します。</p></div>
+</div></div>
+
+<div style="display:flex;flex-direction:column;gap:16px"><h3 style="margin:0;font-family:'Zen Kaku Gothic New',sans-serif;font-size:22px;color:#F1EEE8">Environment / Gallery</h3>
+<div class="grid">
+<div class="card"><div style="position:relative"><video controlsList="nodownload noremoteplayback" disablepictureinpicture data-v="4" poster="assets/adaa8bc7c808.jpg" controls="" muted="" loop="" playsinline="" preload="metadata" style="width:100%;aspect-ratio:16/9;border-radius:6px;display:block;background:#000"></video><button type="button" data-vzoom="4" aria-label="動画を拡大して再生" style="position:absolute;right:8px;top:8px;z-index:2;border:0;background:rgba(0,0,0,.65);color:#F1EEE8;font-size:15px;line-height:1;width:30px;height:30px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:4px;cursor:zoom-in">⤢</button></div><h4>環境シミュレーション</h4><p>緯度経度に基づく太陽位置で日照を検討。季節プリセットと、時刻に合わせた露出制御に対応します。</p><div class="tags"><span>Sun Position Calculator</span><span>EV100</span></div></div>
+<div class="card"><button type="button" data-zoom="6" aria-label="照明 ON/OFF の比較を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:6px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/624c875de33c.jpg" alt="照明 OFF(左)/ ON(右)の比較" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block"><span style="position:absolute;left:8px;top:8px;background:rgba(0,0,0,.65);color:#F1EEE8;font-size:11px;padding:3px 7px;border-radius:4px">OFF</span><span style="position:absolute;right:8px;top:8px;background:rgba(0,0,0,.65);color:#F1EEE8;font-size:11px;padding:3px 7px;border-radius:4px">ON</span></button><h4>照明 ON/OFF</h4><p>器具とライトを 1 つにまとめた照明 Blueprint で、部屋ごとの点灯を制御。発光面は Custom Primitive Data で切り替えます。</p></div>
+<div class="card"><button type="button" data-zoom="7" aria-label="Media パネルの画像一覧 を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:6px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/ddf6186048d1.jpg" alt="Media パネルの画像一覧" style="width:100%;aspect-ratio:16/9;object-fit:contain;background:#212121;display:block"></button><h4>メディア / スクリーンショット</h4><p>画像・動画のプレゼンテーションをアプリ内で再生。高解像度のスクリーンショット保存とギャラリー表示に対応します。</p></div>
+</div></div>
+</section>
+
+<section id="rendering" style="background:#15181B;border-top:1px solid #24282C;border-bottom:1px solid #24282C">
+<div style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px"><div class="eyebrow">03 — Rendering &amp; Environment</div><h2 class="h2">建築写真の文法を、リアルタイムに。</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:24px;align-items:start">
+<div style="display:flex;flex-direction:column;gap:16px"><div style="display:flex;flex-direction:column;gap:8px"><button type="button" data-zoom="9" aria-label="TiltShift なし(見上げで縦線が傾く) を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:10px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/8b0ae4adbcd2.jpg" alt="TiltShift なし(見上げで縦線が傾く)" style="width:100%;aspect-ratio:1920/1039;object-fit:cover;display:block"><span style="position:absolute;left:8px;top:8px;background:rgba(0,0,0,.7);color:#F1EEE8;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px">TiltShift OFF</span></button></div><div style="display:flex;flex-direction:column;gap:8px"><button type="button" data-zoom="10" aria-label="TiltShift あり(縦線を垂直に補正) を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:10px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/ae09f236e101.jpg" alt="TiltShift あり(縦線を垂直に補正)" style="width:100%;aspect-ratio:1920/1039;object-fit:cover;display:block"><span style="position:absolute;left:8px;top:8px;background:rgba(0,0,0,.7);color:#F1EEE8;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px">TiltShift ON</span></button></div></div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<div class="card"><h4>TiltShift カメラ</h4><p>見上げ・見下ろしで縦線が傾く問題を、ピッチ固定+オーバースキャン+UV シフトで補正。ウォークスルー中も建築写真のような垂直を保ちます。</p></div>
+<div class="card"><h4>マスク出力(AOV)</h4><p>Movie Render Graph で、マテリアルスロット ID・面の向き(6 方向を色分け)・奥行き(Depth)のマスクを書き出し、後工程のレタッチに使えるようにしています。</p><div class="tags"><span>Movie Render Graph</span><span>Post Process Material</span></div></div>
+<div class="card"><h4>マスターマテリアル</h4><p>用途別のマスター(Default / Tile / Alpha / Emissive / Glass / Displacement)を整備。使わないテクスチャは Static Switch で読み込まず、MI 単位で軽量化できます。</p></div>
+<div class="card"><h4>PCG による植栽配置</h4><p>閉じたスプラインで範囲を描くだけで、樹木や下草を自動で配置。エディタで生成して保存する方式にし、実行時の負荷をかけずに広い敷地の植栽を短時間で整えられます。</p><div class="tags"><span>PCG</span><span>Nanite Foliage</span><span>Spline</span></div></div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<h3 style="margin:0;font-family:'Zen Kaku Gothic New',sans-serif;font-size:20px;color:#F1EEE8">マスク出力の例</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px">
+<div style="display:flex;flex-direction:column;gap:10px"><button type="button" data-zoom="3" aria-label="Normal — 面の向きを 6 方向に色分け を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:8px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/50305eb375ac.png" alt="Normal — 面の向きを 6 方向に色分け" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000"></button><div style="font-size:13px;line-height:1.6;color:#9AA0A6">Normal — 面の向きを 6 方向に色分け</div></div>
+<div style="display:flex;flex-direction:column;gap:10px"><button type="button" data-zoom="4" aria-label="Depth — カメラからの奥行き を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:8px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/c8df396c7a6f.jpg" alt="Depth — カメラからの奥行き" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000"></button><div style="font-size:13px;line-height:1.6;color:#9AA0A6">Depth — カメラからの奥行き</div></div>
+<div style="display:flex;flex-direction:column;gap:10px"><button type="button" data-zoom="5" aria-label="Material Slot ID — マテリアルごとに色分け を拡大して表示" style="position:relative;display:block;width:100%;padding:0;border:0;background:#000;border-radius:8px;overflow:hidden;cursor:zoom-in"><img loading="lazy" decoding="async" draggable="false" src="assets/3bf2c0d9c49a.png" alt="Material Slot ID — マテリアルごとに色分け" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000"></button><div style="font-size:13px;line-height:1.6;color:#9AA0A6">Material Slot ID — マテリアルごとに色分け</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="architecture" style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px"><div class="eyebrow">04 — Architecture</div><h2 class="h2">データ・管理・表示を分けて、拡張に強く。</h2></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:stretch">
+<div class="card" style="flex:1 1 240px"><div class="eyebrow">Data</div><h4>内容を持つ</h4><p>PrimaryDataAsset / GameplayTags で、仕上げ・間取り・情報・メディアを定義。</p></div>
+<div style="display:flex;align-items:center;justify-content:center;color:#E3A857;font-size:22px;flex:0 0 24px" aria-hidden="true">→</div>
+<div class="card" style="flex:1 1 240px"><div class="eyebrow">Manager</div><h4>状態を管理する</h4><p>GameState・Actor Component の Manager が自己登録した対象を一括管理。</p></div>
+<div style="display:flex;align-items:center;justify-content:center;color:#E3A857;font-size:22px;flex:0 0 24px" aria-hidden="true">→</div>
+<div class="card" style="flex:1 1 240px"><div class="eyebrow">UI</div><h4>見せる</h4><p>画面を領域に分けた HUD に、共通の枠(WBP_PanelFrame)でパネルを表示。</p></div>
+</div>
+<div class="card" style="gap:14px"><h4>パフォーマンスのために選んだこと</h4>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:10px 28px;font-size:14px;line-height:1.75;color:#B9BEC4">
+<div>・植栽の葉は Masked を避けて Nanite + Opaque</div>
+<div>・PCG は実行時ではなくエディタで生成して保存</div>
+<div>・発光の ON/OFF は MID を作らず Custom Primitive Data</div>
+<div>・ミニマップ・コンパスの更新は Tick を間引いて実行</div>
+<div>・使わないテクスチャは Static Switch で読まない</div>
+<div>・データはソフト参照+非同期ロードで必要な時だけ</div>
+</div></div>
+</section>
+
+<section style="background:#15181B;border-top:1px solid #24282C">
+<div style="max-width:1200px;margin:0 auto;padding:56px 24px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
+<a href="index.html" style="display:flex;align-items:center;min-height:52px;padding:0 22px;border:1px solid #2A2E33;border-radius:8px;background:#181B1E">← 作品一覧へ戻る</a>
+<a href="perspective.html" style="display:flex;align-items:center;min-height:52px;padding:0 22px;border:1px solid #2A2E33;border-radius:8px;background:#181B1E">次の作品:パース・アニメーション制作 →</a>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:0 24px 32px;font-size:12px;color:#8A9097">© Shoki</div>
+</section>
+
+</div>
+
+<div id="zoom-ov" style="display:none;position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.9);align-items:center;justify-content:center;padding:24px;box-sizing:border-box">
+<button type="button" data-close-zoom="" aria-label="画像をクリックして閉じる" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:zoom-out"><img loading="lazy" decoding="async" draggable="false" id="zoom-img" alt="" style="max-width:100%;max-height:100%;object-fit:contain;border-radius:6px"></button>
+<button type="button" data-close-zoom="" aria-label="拡大表示を閉じる" style="position:absolute;top:16px;right:16px;min-width:44px;min-height:44px;border:1px solid #4A4F55;border-radius:8px;background:#181B1E;color:#F1EEE8;font-size:15px;padding:0 14px;cursor:pointer">閉じる ✕</button>
+</div>
+
+
+<div id="vid-ov" style="display:none;position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.9);align-items:center;justify-content:center;padding:24px;box-sizing:border-box">
+<button type="button" data-close-vid="" aria-label="背景をクリックして閉じる" style="position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:zoom-out"></button>
+<video id="vid-el" controlsList="nodownload noremoteplayback" disablepictureinpicture  controls="" autoplay="" muted="" loop="" playsinline="" style="position:relative;z-index:1;max-width:100%;max-height:100%;border-radius:6px;background:#000"></video>
+<button type="button" data-close-vid="" aria-label="拡大表示を閉じる" style="position:absolute;top:16px;right:16px;z-index:2;min-width:44px;min-height:44px;border:1px solid #4A4F55;border-radius:8px;background:#181B1E;color:#F1EEE8;font-size:15px;padding:0 14px;cursor:pointer">閉じる ✕</button>
+</div>
+
+
+<script>window.__VIDS=[{"src": "assets/60bc42862dea.mp4", "poster": "assets/adb74bca9f96.jpg", "m": "assets/6286067c9d61.mp4"}, {"src": "assets/90558444f374.mp4", "poster": "assets/2f81e5c7b26d.jpg", "m": "assets/15485c9564ae.mp4"}, {"src": "assets/b9ea5bb47fb2.mp4", "poster": "assets/f266b7caeb92.jpg", "m": "assets/38b85ed475bb.mp4"}, {"src": "assets/59771afad5be.mp4", "poster": "assets/ea167c62f0bd.jpg", "m": "assets/57bcae4db577.mp4"}, {"src": "assets/5bf31402a5a0.mp4", "poster": "assets/adaa8bc7c808.jpg", "m": "assets/4801780b87d0.mp4"}, {"src": "assets/540a88c98f10.mp4", "poster": "assets/504dc4eb0a03.jpg", "m": "assets/c73cc1577b8c.mp4"}, {"src": "assets/81493f5300f5.mp4", "poster": "assets/5e3b096e34fd.jpg", "m": "assets/d4f172317924.mp4"}, {"src": "assets/377958d113ca.mp4", "poster": "assets/1bafb24d8e53.jpg", "m": "assets/2c9347f01c59.mp4"}];window.__IMGS=[{"src": "assets/5a1cc465f77e.jpg", "alt": "測定ツールで家具と天井高を計測した画面"}, {"src": "assets/63c8f1bc0ca9.jpg", "alt": "Fly モードで上空から見た建物"}, {"src": "assets/e377cb80d392.jpg", "alt": "InfoSystem の物件情報パネル"}, {"src": "assets/50305eb375ac.png", "alt": "Normal — 面の向きを 6 方向に色分け"}, {"src": "assets/c8df396c7a6f.jpg", "alt": "Depth — カメラからの奥行き"}, {"src": "assets/3bf2c0d9c49a.png", "alt": "Material Slot ID — マテリアルごとに色分け"}, {"src": "assets/624c875de33c.jpg", "alt": "照明 OFF(左)/ ON(右)の比較"}, {"src": "assets/ddf6186048d1.jpg", "alt": "Media パネルの画像一覧"}, {"src": "assets/a59997a42e50.jpg", "alt": "画面下のメインメニュー"}, {"src": "assets/8b0ae4adbcd2.jpg", "alt": "TiltShift なし(見上げで縦線が傾く)"}, {"src": "assets/ae09f236e101.jpg", "alt": "TiltShift あり(縦線を垂直に補正)"}];</script>
+<script>
+(function(){
+var mob=window.matchMedia&&window.matchMedia('(max-width: 768px)').matches;
+var V=window.__VIDS||[], I=window.__IMGS||[];
+document.addEventListener('contextmenu',function(e){ if(e.target.closest('video,img')) e.preventDefault(); });
+document.querySelectorAll('video[data-v]').forEach(function(v){
+  var d=V[+v.getAttribute('data-v')]; if(!d) return;
+  if(v.hasAttribute('data-auto')){ if(mob){ v.preload='none'; } else { v.autoplay=true; v.muted=true; } }
+  v.src=(mob&&d.m)?d.m:d.src;
+});
+var zo=document.getElementById('zoom-ov'), zi=document.getElementById('zoom-img');
+var vo=document.getElementById('vid-ov'), vv=document.getElementById('vid-el');
+document.querySelectorAll('[data-zoom]').forEach(function(b){ b.addEventListener('click',function(){ var d=I[+b.getAttribute('data-zoom')]; if(!d||!zo) return; zi.src=d.src; zi.alt=d.alt||''; zo.style.display='flex'; }); });
+document.querySelectorAll('[data-vzoom]').forEach(function(b){ b.addEventListener('click',function(){ var d=V[+b.getAttribute('data-vzoom')]; if(!d||!vo) return; vv.poster=d.poster||''; vv.src=(mob&&d.m)?d.m:d.src; vo.style.display='flex'; vv.play&&vv.play().catch(function(){}); }); });
+document.querySelectorAll('[data-close-zoom]').forEach(function(b){ b.addEventListener('click',function(){ zo.style.display='none'; zi.removeAttribute('src'); }); });
+document.querySelectorAll('[data-close-vid]').forEach(function(b){ b.addEventListener('click',function(){ vv.pause(); vv.removeAttribute('src'); vv.load(); vo.style.display='none'; }); });
+document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ document.querySelectorAll('[data-close-zoom],[data-close-vid]').forEach(function(){}); if(zo&&zo.style.display==='flex'){zo.style.display='none';} if(vo&&vo.style.display==='flex'){vv.pause();vo.style.display='none';} } });
+})();
+</script>
+</body>
+</html>
